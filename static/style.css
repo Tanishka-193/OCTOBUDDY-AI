@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+:root {
+    --octo-blue: #4E6CFF;
+    --octo-pink: #FF4E8E;
+    --octo-bg: #F0F7FF;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--octo-bg);
+    color: #2D336B;
+    overflow-x: hidden;
+}
+
+/* Mascot Animation */
+.mascot-float {
+    animation: octoBounce 4s ease-in-out infinite;
+}
+
+@keyframes octoBounce {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(3deg); }
+}
+
+/* UI Components */
+.bubble-card {
+    background: white;
+    border-radius: 40px;
+    border: 4px solid white;
+    box-shadow: 0 20px 40px rgba(157, 175, 255, 0.15);
+}
+
+.bubble-input {
+    background: #F8FAFF;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+.bubble-input:focus {
+    border-color: var(--octo-blue);
+    background: white;
+    outline: none;
+}
+
+.octo-btn {
+    border-radius: 25px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    font-weight: 800;
+}
+
+.octo-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Floating Chat Bubble Container */
+.floating-octo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(78, 108, 255, 0.2);
+    cursor: pointer;
+    z-index: 1000;
+    border: 4px solid white;
+}

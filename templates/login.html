@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Octobuddy Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: #f8faff; height: 100vh; display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+        .card { background: white; padding: 60px; border-radius: 50px; width: 400px; text-align: center; box-shadow: 0 40px 100px rgba(0,0,0,0.05); }
+        .mascot { width: 140px; margin: 0 auto 30px; animation: float 4s infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        input { width: 100%; padding: 18px; border-radius: 20px; background: #f1f5f9; border: none; font-weight: 700; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/mascot.png') }}" class="mascot">
+        <h1 class="text-2xl font-black italic mb-8">OCTOBUDDY ACCESS</h1>
+        <input type="email" id="e" placeholder="Email">
+        <input type="password" id="p" placeholder="Password">
+        <button onclick="login()" class="w-full bg-blue-600 text-white p-5 rounded-2xl font-black uppercase">Initialize Link</button>
+        <p class="mt-6 text-xs font-bold text-slate-400">No account? <a href="/signup" class="text-blue-500">Sign Up</a></p>
+    </div>
+    <script>
+        async function login() {
+            const res = await fetch('/login', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:document.getElementById('e').value, password:document.getElementById('p').value}) });
+            const d = await res.json();
+            if(d.success) window.location.href = d.redirect;
+            else alert(d.message);
+        }
+    </script>
+</body>
+</html>

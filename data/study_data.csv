@@ -1,0 +1,257 @@
+topic,content,level,category
+Solar System,"The collection of eight planets and their moons in orbit round the sun, together with smaller bodies in the form of asteroids, meteoroids, and comets.",Junior,Astronomy
+States of Matter,"The distinct forms that different phases of matter take on: Solid (fixed shape), Liquid (takes container shape), and Gas (fills space).",Junior,Science
+Fractions,"A numerical representation of a part of a whole, consisting of a numerator (top) and a denominator (bottom).",Junior,Math
+Plate Tectonics,A scientific theory describing the large-scale motion of seven large plates and the movements of a larger number of smaller plates of Earth's lithosphere.,Middle,Geology
+Magna Carta,"A royal charter of rights agreed to by King John of England in 1215, establishing the principle that everyone is subject to the law.",Middle,History
+Ecosystems,"A biological community of interacting organisms and their physical environment, including biotic and abiotic factors.",Middle,Biology
+Cellular Respiration,"The process by which cells break down glucose and oxygen to produce energy (ATP), water, and carbon dioxide.",High School,Biology
+ Newton's Second Law,"The acceleration of an object is directly proportional to the net force acting upon it and inversely proportional to its mass: F=ma.",High School,Physics         
+World War II,"A global war that lasted from 1939 to 1945, involving the vast majority of the world's countries and two opposing military alliances: the Allies and the Axis.",High School,History
+Logarithms,"The inverse function to exponentiation. The logarithm of a given number x is the exponent to which another fixed number, the base b, must be raised to produce that number x.",High School,Math
+Stellar Evolution,"The process by which a star changes over the course of time, from a protostar in a nebula to a white dwarf, neutron star, or black hole.",College,Astrophysics
+Schrödinger Equation,A linear partial differential equation that governs the wave function of a quantum-mechanical system.,College,Quantum Physics
+Behavioral Economics,The study of psychology as it relates to the economic decision-making processes of individuals and institutions.,College,Economics
+Artificial Intelligence,"The simulation of human intelligence processes by machines, especially computer systems, including learning, reasoning, and self-correction.",College,Computer Science
+Butterfly Life Cycle,"The four stages of growth: Egg, Larva (caterpillar), Pupa (chrysalis), and Adult (butterfly).",Junior,Biology
+Continents,"The seven large landmasses on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.",Junior,Geography
+Magnetism,"A physical phenomenon produced by the motion of electric charge, resulting in attractive and repulsive forces between objects.",Middle,Physics
+Renaissance,"A fervent period of European cultural, artistic, political, and economic rebirth following the Middle Ages (14th–16th century).",Middle,History
+Chemical Bonding,The process where atoms combine by sharing (covalent) or transferring (ionic) electrons to achieve stability.,High School,Chemistry
+Shakespeare,"An English playwright and poet of the 16th century, famous for works like Hamlet, Romeo and Juliet, and Macbeth.",High School,Literature
+Calculus: Derivatives,A measure of how a function changes as its input changes; represents the slope of a line tangent to a curve.,High School,Math
+Black Holes,"Regions of spacetime where gravity is so strong that nothing, not even light, can escape. Formed by collapsed massive stars.",College,Astronomy
+Maxwell's Equations,A set of four partial differential equations that form the foundation of classical electromagnetism and electric circuits.,College,Engineering
+Standard Deviation,A measure of the amount of variation or dispersion of a set of values in a statistical distribution.,College,Statistics
+Machine Learning,A subset of AI focused on building systems that learn from data to improve performance on a specific task over time.,College,Tech
+The Great Depression,"The worst economic downturn in the history of the industrialized world, lasting from 1929 to 1939.",College,History
+Plant Parts,"Roots soak up water, stems hold the plant up, and leaves catch sunlight to make food.",Junior,Biology
+Simple Machines,"Tools like levers, pulleys, and inclined planes that make work easier by changing force.",Junior,Physics
+Ancient Egypt,"A civilization in North Africa famous for pyramids, pharaohs, and writing called hieroglyphics.",Middle,History
+Plate Boundaries,"Places where tectonic plates meet: Divergent (pull apart), Convergent (push together), and Transform (slide).",Middle,Geology
+Atomic Structure,Atoms consist of a nucleus (protons and neutrons) surrounded by a cloud of orbiting electrons.,High School,Chemistry
+Supply and Demand,The economic model of price determination in a market based on availability and consumer desire.,High School,Economics
+Calculus: Integrals,The mathematical process of finding the area under a curve; the inverse operation of differentiation.,High School,Mathematics
+Cell Signaling,The complex system of communication that governs basic cellular activities and coordinates cell actions.,College,Molecular Bio
+Tensor Calculus,An extension of vector calculus used in physics and engineering to describe linear relations between vectors.,College,Mathematics
+Keynesianism,An economic theory that advocates for increased government expenditures to stimulate demand and pull an economy out of depression.,College,Economics
+Quantum Field Theory,"A theoretical framework that combines classical field theory, special relativity, and quantum mechanics.",College,Theoretical Physics
+Constitutional Law,"The body of law which defines the relationship of different entities within a state, namely, the executive, the legislature, and the judiciary.",College,Law
+Data Structures,"Specialized formats for organizing, processing, retrieving, and storing data, such as Arrays, Linked Lists, and Hash Tables.",College,Computer Science
+Projectile Motion,"Motion of an object thrown into the air, subject only to acceleration of gravity. Range R=(u2sin2θ)/g.",JEE/NEET,Physics
+Coulomb's Law,The force between two point charges is directly proportional to the product of charges and inversely to the square of distance: F=k(q1q2)/r2.,JEE/NEET,Physics
+Semiconductors,Materials with conductivity between conductors and insulators. P-type (holes) and N-type (electrons) are created by doping.,JEE,Physics
+Periodic Trends,Atomic size decreases across a period; Electronegativity and Ionization Energy increase across a period.,JEE/NEET,Chemistry
+Organic: Sn1 vs Sn2,"Sn1: Two-step, carbocation intermediate, polar protic solvent. Sn2: One-step, inversion of configuration, polar aprotic solvent.",JEE/NEET,Chemistry
+Thermodynamics,First Law: ΔU=Q−W. Entropy (S) is the measure of disorder. Gibbs Free Energy (ΔG=ΔH−TΔS).,JEE,Chemistry
+Plant Kingdom,"Classification: Thallophyta, Bryophyta (Amphibians of plant kingdom), Pteridophyta, Gymnosperms, and Angiosperms.",NEET,Biology
+Human Heart,Four-chambered organ. Deoxygenated blood enters Right Atrium; Oxygenated blood leaves through Left Ventricle via Aorta.,NEET,Biology
+Genetics: Mendel,Law of Segregation and Law of Independent Assortment. Dihybrid cross ratio is 9:3:3:1.,NEET,Biology
+Matrices & Det,Used for solving linear equations. $,A,= 0$ means the matrix is singular and has no inverse.
+Integration: By Parts,Formula: ∫udv=uv−∫vdu. Follow the ILATE rule for choosing the 'u' function.,JEE,Math
+Differential Equations,"First-order DE: dy/dx + P(x)y = Q(x). Second-order DE: ay'' + by' + cy = 0; characteristic equation.",JEE,Math
+Vector Algebra,"Dot Product: A·B=|A||B|cosθ. Cross Product: A×B=|A||B|sinθ n̂.",JEE,Math
+Electrostatics,"Study of stationary electric charges. Gauss's Law: ∮E·dA = Q/ε₀.",JEE,Physics
+Kinematics,"Equations of motion: v=u+at, s=ut+½at², v²=u²+2as.",JEE,Physics 
+Fluid Mechanics,"Bernoulli's Equation: P + ½ρv ² + ρgh = constant. Continuity Equation: A₁v₁=A₂v₂.",JEE,Physics
+Chemical Kinetics,"Rate Law: Rate = k[A]^m[B]^n. Half-life for first-order reaction: t₁/₂=0.693/k.",JEE/NEET,Chemistry
+Electrochemistry,"Nernst Equation: E=E°−(RT/nF)lnQ. Standard Electrode Potentials determine cell voltage.",JEE/NEET,Chemistry
+Human Digestive System,"Organs: Mouth, Esophagus, Stomach, Small Intestine, Large Intestine, Liver, Pancreas. Enzymes: Amylase, Protease, Lipase.",NEET,Biology
+Respiratory System,"Organs: Nose, Pharynx, Larynx, Trachea, Bronchi, Lungs. Gas Exchange occurs in Alveoli.",NEET,Biology       
+Neural Networks,"Computational models inspired by the human brain, consisting of layers of interconnected nodes (neurons) that process data.",College,Computer Science
+Evolutionary Biology,"The study of the origins and changes in the diversity of life over time, focusing on processes like natural selection and genetic drift.",College,Biology
+Game Theory,"The study of mathematical models of strategic interaction among rational decision-makers, used in economics, political science, and psychology.",College,Economics
+Advanced Algorithms,"Complex procedures or formulas for solving problems, including graph algorithms, dynamic programming, and NP-completeness.",College,Computer Science
+Statistical Mechanics,"A branch of theoretical physics that uses probability theory to study the behavior of systems of a large number of particles.",College,Physics
+Philosophy of Science,"The study of the assumptions, foundations, and implications of science, including the scientific method and the nature of scientific knowledge.",College,Philosophy
+Modernist Literature,"A literary movement characterized by a break with traditional forms and techniques, exploring themes of alienation, fragmentation, and the subconscious.",College,Literature
+Advanced Microeconomics,"The study of individual agents' behavior in the economy, including consumer theory, producer theory, and market structures.",College,Economics
+Renewable Energy,"Energy from sources that are naturally replenishing, such as solar, wind, hydro, and geothermal power.",Middle,Environmental Science
+Food Chains,"A series of organisms each dependent on the next as a source of food, illustrating energy flow in an ecosystem.",Middle,Biology
+Human Skeleton,"The internal framework of the body, consisting of bones that support and protect organs, and enable movement.",Middle,Biology
+Newton's Laws,"First Law: Inertia. Second Law: F=ma. Third Law: Action-Reaction.",Junior,Physics
+Weather vs Climate,"Weather: Short-term atmospheric conditions. Climate: Long-term patterns and averages of weather over time.",Junior,Environmental Science
+Photosynthesis,"The process by which green plants use sunlight to synthesize foods from carbon dioxide and water, producing oxygen as a byproduct.",Junior,Biology
+Pythagorean Theorem,"In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides: a² + b² = c².",Junior,Math     
+Human Body Systems,"Major systems include circulatory, respiratory, digestive, nervous, and musculoskeletal systems, each with specific functions.",Middle,Biology
+Water Cycle,"The continuous movement of water on, above, and below the surface of the Earth, including processes like evaporation, condensation, precipitation, and collection.",Middle,Environmental Science
+Electric Circuits,"A closed loop that allows current to flow, consisting of components like resistors, capacitors, and inductors.",High School,Physics
+Periodic Table,"A tabular arrangement of chemical elements, organized by atomic number, electron configuration, and recurring chemical properties.",High School,Chemistry
+Literary Devices,"Techniques used by writers to convey meaning, including metaphor, simile, alliteration, and foreshadowing.",High School,Literature
+Genetics: DNA,"Deoxyribonucleic acid (DNA) is the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms.",High School,Biology
+Thermodynamics Laws,"Zeroth Law: Thermal equilibrium. First Law: Energy conservation. Second Law: Entropy increase. Third Law: Absolute zero unattainable.",College,Physics
+Relativity Theory,"Special Relativity: Laws of physics are the same in all inertial frames. General Relativity: Gravity as curvature of spacetime.",College,Physics
+Neuroscience,"The scientific study of the nervous system, including the brain, spinal cord, and neural networks.",College,Biology
+Cybersecurity,"The practice of protecting systems, networks, and programs from digital attacks, theft, and damage.",College,Computer Science
+Behaviorism,"A theory of learning based on the idea that all behaviors are acquired through conditioning.",College,Psychology       
+Climate Change,"Long-term alteration of temperature and typical weather patterns in a place, largely due to human activities like burning fossil fuels.",Middle,Environmental Science
+Volcanoes,"Openings in the Earth's crust that allow molten rock, ash, and gases to escape from below the surface.",Middle,Geology
+Human Muscular System,"The system of muscles in the body that enables movement, maintains posture, and produces heat.",Middle,Biology
+Gravity,"A natural phenomenon by which all things with mass or energy are brought toward one another, including objects ranging from atoms to planets and stars.",Junior,Physics
+ continents,"The seven large landmasses on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.",Junior,Geography      
+Photosynthesis,"The process by which green plants use sunlight to synthesize foods from carbon dioxide and water, producing oxygen as a byproduct.",Junior,Biology
+Simple Machines,"Tools like levers, pulleys, and inclined planes that make work easier by changing force.",Junior,Physics
+Ancient Egypt,"A civilization in North Africa famous for pyramids, pharaohs, and writing called hieroglyphics.",Middle,History
+Plate Boundaries,"Places where tectonic plates meet: Divergent (pull apart), Convergent (push together), and Transform (slide).",Middle,Geology
+Atomic Structure,Atoms consist of a nucleus (protons and neutrons) surrounded by a cloud of orbiting electrons.,High School,Chemistry
+Supply and Demand,The economic model of price determination in a market based on availability and consumer desire.,High School,Economics
+Calculus: Integrals,The mathematical process of finding the area under a curve; the inverse operation of differentiation.,High School,Mathematics
+Cell Signaling,The complex system of communication that governs basic cellular activities and coordinates cell actions.,College,Molecular Bio
+Tensor Calculus,An extension of vector calculus used in physics and engineering to describe linear relations between vectors.,College,Mathematics
+Keynesianism,An economic theory that advocates for increased government expenditures to stimulate demand and pull an economy out of depression.,College,Economics
+Quantum Field Theory,"A theoretical framework that combines classical field theory, special relativity, and quantum mechanics.",College,Theoretical Physics
+Constitutional Law,"The body of law which defines the relationship of different entities within a state, namely, the executive, the legislature, and the judiciary.",College,Law
+Data Structures,"Specialized formats for organizing, processing, retrieving, and storing data, such as Arrays, Linked Lists, and Hash Tables.",College,Computer Science 
+Projectile Motion,"Motion of an object thrown into the air, subject only to acceleration of gravity. Range R=(u2sin2θ)/g.",JEE/NEET,Physics
+Coulomb's Law,The force between two point charges is directly proportional to the product of charges and inversely to the square of distance: F=k(q1q2)/r2.,JEE/NEET,Physics
+Semiconductors,Materials with conductivity between conductors and insulators. P-type (holes) and N-type (electrons) are created by doping.,JEE,Physics
+Periodic Trends,Atomic size decreases across a period; Electronegativity and Ionization Energy increase across a period.,JEE/NEET,Chemistry
+Organic: Sn1 vs Sn2,"Sn1: Two-step, carbocation intermediate, polar protic solvent. Sn2: One-step, inversion of configuration, polar aprotic solvent.",JEE/NEET,Chemistry
+Thermodynamics,First Law: ΔU=Q−W. Entropy (S) is the measure of disorder. Gibbs Free Energy (ΔG=ΔH−TΔS).,JEE,Chemistry
+Plant Kingdom,"Classification: Thallophyta, Bryophyta (Amphibians of    plant kingdom), Pteridophyta, Gymnosperms, and Angiosperms.",NEET,Biology
+Human Heart,Four-chambered organ. Deoxygenated blood enters Right Atrium; Oxygenated blood leaves through Left Ventricle via Aorta.,NEET,Biology
+Genetics: Mendel,Law of Segregation and Law of Independent Assortment. Dihybrid cross ratio is 9:3:3:1.,NEET,Biology
+Matrices & Det,Used for solving linear equations. $,A,= 0$ means the matrix is singular and has no inverse.
+Integration: By Parts,Formula: ∫udv=uv−∫vdu. Follow the ILATE rule for choosing the 'u' function.,JEE,Math
+Differential Equations,"First-order DE: dy/dx + P(x)y = Q(x). Second-order DE: ay'' + by' + cy = 0; characteristic equation.",JEE,Math
+Vector Algebra,"Dot Product: A·B=|A||B|cosθ. Cross Product: A×B=|A||B|sinθ n̂.",JEE,Math
+Electrostatics,"Study of stationary electric charges. Gauss's Law: ∮E·dA = Q/ε₀.",JEE,Physics
+Kinematics,"Equations of motion: v=u+at, s=ut+½at², v²=u²+2as.",JEE,Physics 
+Fluid Mechanics,"Bernoulli's Equation: P + ½ρv ² + ρgh = constant. Continuity Equation: A₁v₁=A₂v₂.",JEE,Physics
+Topic,Content,Level,Category
+Heisenberg Uncertainty,A fundamental limit in quantum mechanics: ΔxΔp≥ℏ/2. One cannot precisely know both the position and momentum of a particle simultaneously.,College,Quantum Physics
+Fluid Dynamics (Navier-Stokes),"Equations that describe the motion of viscous fluid substances. They are essential for modeling weather, ocean currents, and airflow around wings.",College,Engineering
+Neuroplasticity,"The brain's ability to reorganize itself by forming new neural connections throughout life, allowing neurons to compensate for injury and adjust to new situations.",College,Neuroscience
+Game Theory (Nash Equilibrium),A situation in a non-cooperative game where no player can benefit by changing their strategy while the other players keep theirs unchanged.,College,Economics
+Epigenetics,"The study of changes in organisms caused by modification of gene expression rather than alteration of the genetic code itself (e.g., DNA methylation).",College,Genetics
+Fourier Transform,"A mathematical transform that decomposes a function (often a signal) into its constituent frequencies, represented as a sum of sine and cosine waves.",College,Mathematics
+Critical Theory,A social philosophy focusing on the reflective assessment and critique of society and culture to reveal and challenge power structures.,College,Sociology
+Bayesian Inference,A method of statistical inference in which Bayes' theorem is used to update the probability for a hypothesis as more evidence or information becomes available.,College,Statistics
+Standard Model,The theory describing three of the four known fundamental forces (excluding gravity) and classifying all known subatomic particles.,College,Particle Physics
+CRISPR-Cas9,"A revolutionary gene-editing technology that allows for precise, directed changes to genomic DNA, enabling advancements in genetics and medicine.",College,Biotechnology       
+Climate Change,"Long-term alteration of temperature and typical weather patterns in a place, largely due to human activities like burning fossil fuels.",Middle,Environmental Science
+Volcanoes,"Openings in the Earth's crust that allow molten rock, ash, and gases to escape from below the surface.",Middle,Geology
+Human Muscular System,"The system of muscles in the body that enables movement, maintains posture, and produces heat.",Middle,Biology
+Gravity,"A natural phenomenon by which all things with mass or energy are brought toward one another, including objects ranging from atoms to planets and stars.",Junior,Physics        
+Continents,"The seven large landmasses on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.",Junior,Geography
+Photosynthesis,"The process by which green plants use sunlight to synthesize foods from carbon dioxide and water, producing oxygen as a byproduct.",Junior,Biology
+Simple Machines,"Tools like levers, pulleys, and inclined planes that make work easier by changing force.",Junior,Physics
+Topic,Content,Level,Category
+Input/Output,"Input devices (keyboard, mouse) send data to the computer. Output devices (monitor, printer) show the results.",Junior,Hardware
+Binary Code,"The language of computers consisting of only 0s and 1s. Every number, letter, and image is made of these bits.",Junior,Data
+Algorithms,"A step-by-step set of instructions to complete a task, like a recipe for baking a cake.",Junior,Programming
+Logic Gates,"The building blocks of digital circuits (AND, OR, NOT) that make decisions based on electric signals.",Middle,Hardware
+Compilers,Special software that translates human-readable code (like Python) into machine code that the CPU understands.,Middle,Software
+Internet Protocols,Rules like HTTP and IP that allow different computers to talk to each other across the globe.,Middle,Networking
+Data Structures,"Ways to organize data for efficiency. Common types include Arrays (lists), Stacks (LIFO), and Queues (FIFO).",High School,Programming
+Big O Notation,"A mathematical way to describe how long an algorithm takes to run as the input size grows (O(n), O(logn), etc.).",High School,Theory
+Object-Oriented Programming,"A paradigm based on ""objects"" which contain data (attributes) and code (methods). Includes Inheritance and Encapsulation.",High School,Software
+Operating Systems,"Software that manages hardware and provides services for programs. Key tasks: Scheduling, Memory Management, and I/O.",College,Systems
+NP-Completeness,A class of decision problems for which no known efficient (polynomial-time) algorithm exists to solve them.,College,Theory
+Neural Networks,"Computing systems inspired by biological brains. Consist of layers of ""neurons"" that learn patterns from data.",College,AI
+CAP Theorem,"In distributed systems, you can only provide two out of three: Consistency, Availability, or Partition Tolerance.",College,Databases
+Quantum Computing,"A type of computation that uses quantum-mechanical phenomena, such as superposition and entanglement, to perform operations on data.",College,Computer Science
+Blockchain,"A decentralized digital ledger that records transactions across many computers, ensuring security and transparency.",College,Technology 
+Human Body Systems,"Major systems include circulatory, respiratory, digestive, nervous, and musculoskeletal systems, each with specific functions.",Middle,Biology
+Water Cycle,"The continuous movement of water on, above, and below the surface of the Earth, including processes like evaporation, condensation, precipitation, and collection.",Middle,Environmental Science
+Electric Circuits,"A closed loop that allows current to flow, consisting of components like resistors, capacitors, and inductors.",High School,Physics
+Periodic Table,"A tabular arrangement of chemical elements, organized by atomic number, electron configuration, and recurring chemical properties.",High School,Chemistry
+Topic,Content,Level,Category
+P vs NP,A major unsolved problem in CS. P is the set of problems solvable in polynomial time; NP is the set where solutions are verifiable in polynomial time.,College,Complexity Theory
+Virtual Memory,"A memory management technique that provides an ""idealized"" view of storage, using hardware and software to map virtual addresses to physical ones.",College,OS
+ACID Properties,"Database transaction rules: Atomicity (all or nothing), Consistency, Isolation (no interference), and Durability (permanent).",College,Databases
+REST API,"An architectural style for networked applications. It uses HTTP requests to GET, PUT, POST, and DELETE data, emphasizing statelessness.",College,Web Architecture
+Graph Theory,"Study of graphs (nodes/edges). Used in social networks, GPS routing (Dijkstra's), and compiler optimization.",College,Mathematics
+CI/CD,"Continuous Integration and Continuous Deployment. A DevOps practice of automating code testing and deployment to ensure frequent, reliable updates.",College,Software Eng
+Memory Leaks,"Occur when a program fails to release discarded memory, causing it to ""hog"" RAM and eventually crash the system.",College,Programming
+Microservices,"An architecture where an application is built as a collection of small, independent services communicating over lightweight protocols.",College,Architecture
+Recursion,"A programming technique where a function calls itself. Requires a ""base case"" to prevent infinite loops (Stack Overflow).",College,Algorithms
+Concurrency,"The ability of a program to execute multiple tasks simultaneously, improving performance. Managed via threads, locks, and semaphores.",College,Systems     
+Distributed Systems,"A network of independent computers that work together to appear as a single system, enabling scalability and fault tolerance.",College,Networking  
+Advanced Sorting Algorithms,"Efficient algorithms like Quick Sort, Merge Sort, and Heap Sort that improve upon basic sorting methods for large datasets.",College,Algorithms    
+Advanced Data Structures,"Complex structures like B-Trees, Graphs, and Tries that optimize data storage and retrieval for specific applications.",College,Data Structures   
+Cryptographic Algorithms,"Techniques like RSA, AES, and SHA used to secure data through encryption, hashing, and digital signatures.",College,Cybersecurity 
+Distributed Databases,"Databases that are spread across multiple physical locations, providing redundancy and improved access speed.",College,Databases 
+Advanced Networking Protocols,"Protocols like BGP, OSPF, and MPLS that manage data routing and traffic in large-scale networks.",College,Networking 
+Advanced Machine Learning,"Techniques such as reinforcement learning, deep learning, and ensemble methods for building sophisticated AI models.",College,AI 
+Advanced Operating Systems,"Concepts like kernel architecture, process scheduling, and file systems that enhance OS performance and reliability.",College,OS    
+Advanced Compiler Design,"Techniques for optimizing code generation, intermediate representations, and parsing algorithms in modern compilers.",College,Compilers   
+Distributed Computing,"The study of distributed systems, focusing on algorithms and protocols that enable cooperation among multiple computers.",College,Computer Science   
+Parallel Computing,"A type of computation where many calculations are carried out simultaneously, leveraging multi-core processors and clusters.",College,Computer Science  
+Advanced Software Engineering,"Practices like design patterns, software architecture, and testing methodologies for building robust software systems.",College,Software Eng 
+Advanced Database Management,"Techniques for database optimization, indexing, and transaction management in large-scale applications.",College,Databases    
+Advanced Web Development,"Technologies like Progressive Web Apps, WebAssembly, and advanced JavaScript frameworks for building modern web applications.",College,Web Development    
+
+Advanced Cybersecurity,"Techniques for threat detection, penetration testing, and secure coding practices to protect systems from cyber attacks.",College,Cybersecurity 
+Advanced Algorithms,"Complex procedures or formulas for solving problems, including graph algorithms, dynamic programming, and NP-completeness.",College,Computer Science   
+Statistical Mechanics,"A branch of theoretical physics that uses probability theory to study the behavior of systems of a large number of particles.",College,Physics
+Philosophy of Science,"The study of the assumptions, foundations, and implications of science, including the scientific method and the nature of scientific knowledge.",College,Philosophy
+Modernist Literature,"A literary movement characterized by a break with traditional forms and techniques, exploring themes of alienation, fragmentation, and the subconscious.",College,Literature
+Advanced Microeconomics,"The study of individual agents' behavior in the economy, including consumer theory, producer theory, and market structures.",College,Economics
+Renewable Energy,"Energy from sources that are naturally replenishing, such as solar, wind, hydro, and geothermal power.",Middle,Environmental Science
+Food Chains,"A series of organisms each dependent on the next as a source of food, illustrating energy flow in an ecosystem.",Middle,Biology
+Human Skeleton,"The internal framework of the body, consisting of bones that support and protect organs,    and enable movement.",Middle,Biology    
+Topic,Content,Level,Category
+Input & Output,"Input devices (Keyboard, Mouse) send info to the computer. Output devices (Monitor, Printer) show you the results.",Junior,Hardware
+Storage Devices,"Places where the computer keeps data forever, like Hard Drives and USB sticks. Unlike RAM, these don't forget when turned off.",Junior,Hardware
+Block Coding,"A way to program by dragging ""puzzle pieces"" together. It helps beginners learn logic without worrying about typing mistakes.",Junior,Programming
+Cyber Safety,"Rules for staying safe online: Never share passwords, don't talk to strangers, and always ask an adult before downloading.",Junior,Digital Citizenship
+Search Engines,Tools like Google or Bing that help you find information on the World Wide Web by using keywords.,Middle,Internet
+CPU (The Brain),The Central Processing Unit. It follows instructions and performs all the math and logic needed to run programs.,Middle,Hardware
+Flowcharts,A diagram that shows the steps of an algorithm using shapes like ovals (start/end) and rectangles (actions).,Middle,Algorithms
+Email Etiquette,"Professional ways to communicate: use a clear subject line, start with a greeting, and check for spelling errors.",Middle,Communication
+HTML Basics,"HyperText Markup Language. The ""skeleton"" of a webpage. Tags like <h1> make titles and <p> make paragraphs.",High School,Web Dev
+CSS Basics,"Cascading Style Sheets. The ""clothes"" of a webpage. It controls colors, fonts, and where things sit on the screen.",High School,Web Dev
+Variables,Like a labeled box that holds a value (a number or a word) that can change while the program is running.,High School,Programming
+Conditionals,"""If-Then"" logic. If a condition is true, the computer does one thing; if false, it does something else.",High School,Logic
+Functions,"A reusable block of code that performs a specific task. You can call it multiple times without rewriting it.",High School,Programming
+Databases,"Organized collections of data that can be easily accessed, managed, and updated. Examples include SQL and NoSQL databases.",College,Data Management
+Cloud Computing,"Using remote servers on the internet to store, manage, and process data instead of a local server or personal computer.",College,Networking
+APIs,"Application Programming Interfaces. They let different software programs talk to each other and share data.",College,Software
+DevOps,"A set of practices that combines software development (Dev) and IT operations (Ops  ) to shorten the development lifecycle and deliver high-quality software.",College,Software Eng
+Computer Vision,"A field of AI that enables computers to interpret and make decisions based on visual data  like images and videos.",College,AI 
+Human Body Systems,"Major systems include circulatory, respiratory, digestive, nervous, and musculoskeletal systems, each with specific functions.",Middle,Biology
+Water Cycle,"The continuous movement of water on, above, and below the surface of the Earth , including processes like evaporation, condensation, precipitation, and collection.",Middle,Environmental Science
+Topic,Content,Level,Category
+Push and Pull,"A force is a simple push or pull. It can make an object move, stop, or change its shape.",Class 5,Forces
+Shadows,Shadows are formed when an opaque object blocks light. They are always formed on the opposite side of the light source.,Class 5,Light
+Friction,A force that slows things down when two surfaces rub together. Rough surfaces have more friction than smooth ones.,Class 6,Forces
+Simple Circuits,"A path for electricity to flow. It needs a power source (battery), a path (wire), and a load (bulb).",Class 6,Electricity
+Speed,Speed is how fast an object moves. Formula: Speed=Distance/Time. Standard unit is m/s.,Class 7,Motion
+Heat Transfer,"Heat moves in three ways: Conduction (solids), Convection (liquids/gases), and Radiation (empty space).",Class 7,Thermodynamics
+Sound Waves,"Sound is a vibration that travels through a medium (solid, liquid, or gas). It cannot travel through a vacuum.",Class 8,Waves
+Newton's 1st Law,An object will stay at rest or keep moving at a constant speed unless an outside force acts on it (Inertia).,Class 9,Dynamics
+Archimedes' Principle,"When an object is in water, it experiences an upward force (buoyancy) equal to the weight of the water it displaces.",Class 9,Fluids
+Ohm's Law,The current through a conductor is proportional to the voltage across it. Formula: V=I×R.,Class 10,Electricity
+Refraction,The bending of light as it passes from one medium (like air) to another (like glass) due to a change in speed.,Class 10,Optics
+Magnetic Effect,An electric current flowing through a wire creates a magnetic field around it. This is the basis of electromagnets.,Class 10,Electromagnetism
+Cell Structure,"Cells are the building blocks of life. Key parts: Nucleus (control center), Cytoplasm (jelly-like fluid), Cell Membrane (outer layer).",Class 7,Biology
+Photosynthesis,"Plants make their own food using sunlight, water, and carbon dioxide. They release oxygen as a byproduct.",Class 7,Biology
+Human Digestive System,"The process of breaking down food into nutrients. Key organs: Mouth,    Esophagus, Stomach, Intestines.",Class 8,Biology
+Topic,Content,Level,Category
+States of Matter,"Matter exists in three states: Solid (fixed shape), Liquid (takes container shape), and Gas (fills all available space).",Class 5,Physical Chem
+Solutions,A mixture where a solute (like salt) dissolves completely in a solvent (like water). It is a homogeneous mixture.,Class 6,Mixtures
+Physical Change,"A temporary change where no new substance is formed, like melting ice or tearing paper. It is usually reversible.",Class 7,Reactions
+Chemical Change,"A permanent change where new substances are formed, like rusting of iron or burning of wood. It is irreversible.",Class 7,Reactions
+Acids and Bases,"Acids taste sour and turn blue litmus red. Bases taste bitter, feel soapy, and turn red litmus blue.",Class 8,Acids & Bases
+Metals & Non-metals,"Metals are lustrous, malleable, and good conductors. Non-metals are dull, brittle, and poor conductors.",Class 8,Elements
+Structure of Atom,"Atoms consist of a nucleus (Protons and Neutrons) and Electrons revolving in shells (K, L, M, N).",Class 9,Atomic Structure
+Law of Conservation,Mass can neither be created nor destroyed in a chemical reaction. The total mass of reactants equals the mass of products.,Class 9,Laws
+Chemical Equations,Symbolic representation of a reaction. Example: 2H2​+O2​→2H2​O. Equations must always be balanced.,Class 10,Reactions
+Periodic Table,Elements arranged by Atomic Number. Groups (vertical columns) have similar properties; Periods (horizontal rows) show trends.,Class 10,Classification
+Carbon Bonding,Carbon forms covalent bonds by sharing electrons. It has a unique ability called catenation (linking to other carbons).,Class 10,Organic Chem
+Human Body Systems,"Major systems include circulatory, respiratory, digestive, nervous, and musculoskeletal systems, each with specific functions.",Middle,Biology
+Water Cycle,"The continuous movement of water on, above, and below the surface of the Earth, including processes like evaporation, condensation, precipitation, and collection.",Middle,Environmental Science   
+Topic,Content,Level,Category
+Photosynthesis,"The process by which green plants make food using sunlight, CO2​, and water in the presence of chlorophyll.",Class 5,Botany
+Food Chains,A sequence showing who eats whom in an ecosystem. It starts with producers (plants) and ends with top predators.,Class 5,Ecology
+Cell: Unit of Life,The basic structural and functional unit of all living organisms. Every living thing is made of one or more cells.,Class 6,Cytology
+Sense Organs,"Specialized organs (Eyes, Ears, Nose, Tongue, Skin) that help us perceive and respond to our surroundings.",Class 6,Physiology
+Respiration,The chemical process of breaking down food (glucose) to release energy. It occurs inside the mitochondria of cells.,Class 7,Physiology
+Transpiration,The loss of water vapor from the surface of leaves through tiny pores called stomata. It helps in cooling the plant.,Class 7,Botany
+Microorganisms,"Tiny organisms like Bacteria, Fungi, and Viruses. Some are useful (Yeast in bread), while others cause diseases (Pathogens).",Class 8,Microbiology
+Adolescence,"The period of life when the body undergoes changes leading to reproductive maturity, driven by hormones like Testosterone/Estrogen.",Class 8,Development
+Mitosis vs Meiosis,Mitosis: Cell division for growth (produces 2 identical cells). Meiosis: Division for reproduction (produces 4 unique sex cells).,Class 9,Genetics
+Tissue Types,"Groups of similar cells. Animals have Epithelial, Connective, Muscular, and Nervous tissues. Plants have Meristematic and Permanent.",Class 9,Histology
+Human Heart,A muscular organ that pumps blood. It has 4 chambers: two atria (receive blood) and two ventricles (pump blood).,Class 10,Physiology
+Mendel's Laws,"Principles of heredity: Law of Dominance, Segregation, and Independent Assortment. Explains how traits pass from parents to offspring.",Class 10,Genetics
